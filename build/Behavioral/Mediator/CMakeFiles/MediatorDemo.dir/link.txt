@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/MediatorDemo.dir/main.cpp.o -o MediatorDemo 

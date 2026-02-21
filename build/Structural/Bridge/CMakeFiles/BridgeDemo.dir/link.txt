@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/BridgeDemo.dir/main.cpp.o -o BridgeDemo 

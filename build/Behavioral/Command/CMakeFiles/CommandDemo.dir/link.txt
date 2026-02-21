@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/CommandDemo.dir/main.cpp.o -o CommandDemo 

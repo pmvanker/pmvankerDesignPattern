@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/CompositeDemo.dir/main.cpp.o -o CompositeDemo 

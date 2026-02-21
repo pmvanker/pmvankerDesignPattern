@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/MementoDemo.dir/main.cpp.o -o MementoDemo 

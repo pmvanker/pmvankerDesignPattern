@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/AdapterDemo.dir/main.cpp.o -o AdapterDemo 

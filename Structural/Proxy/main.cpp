@@ -1,5 +1,7 @@
 // Proxy Pattern Demo
 #include <iostream>
+#include <vector>
+#include <algorithm>
 
 class Internet {
 public:

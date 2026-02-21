@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/AbstractFactoryDemo.dir/main.cpp.o -o AbstractFactoryDemo 
